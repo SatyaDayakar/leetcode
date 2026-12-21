@@ -373,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/SatyaDayakar/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SatyaDayakar/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/SatyaDayakar/leetcode/tree/master/0152-maximum-product-subarray) |
+| [0233-number-of-digit-one](https://github.com/SatyaDayakar/leetcode/tree/master/0233-number-of-digit-one) |
 | [0397-integer-replacement](https://github.com/SatyaDayakar/leetcode/tree/master/0397-integer-replacement) |
 | [0509-fibonacci-number](https://github.com/SatyaDayakar/leetcode/tree/master/0509-fibonacci-number) |
 | [0646-maximum-length-of-pair-chain](https://github.com/SatyaDayakar/leetcode/tree/master/0646-maximum-length-of-pair-chain) |
@@ -803,6 +804,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/SatyaDayakar/leetcode/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/SatyaDayakar/leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/SatyaDayakar/leetcode/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/SatyaDayakar/leetcode/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/SatyaDayakar/leetcode/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/SatyaDayakar/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/SatyaDayakar/leetcode/tree/master/0326-power-of-three) |
@@ -883,6 +885,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/SatyaDayakar/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/SatyaDayakar/leetcode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/SatyaDayakar/leetcode/tree/master/0231-power-of-two) |
+| [0233-number-of-digit-one](https://github.com/SatyaDayakar/leetcode/tree/master/0233-number-of-digit-one) |
 | [0326-power-of-three](https://github.com/SatyaDayakar/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/SatyaDayakar/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/SatyaDayakar/leetcode/tree/master/0509-fibonacci-number) |
